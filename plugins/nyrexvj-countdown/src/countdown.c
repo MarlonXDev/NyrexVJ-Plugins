@@ -391,13 +391,16 @@ static int32_t frame(void* instance, double time, double delta, NvjImage* image)
     on[1] = (uint8_t)(150.0 + 105.0 * g);
     on[2] = (uint8_t)(150.0 + 105.0 * b);
     on[3] = 255u;
+    glow[3] = 110u;
     if (finished && fmod(time, 1.0) > 0.5) {
-        on[3] = 0u;
+        on[0] = (uint8_t)(on[0] * 2 / 3);
+        on[1] = (uint8_t)(on[1] * 2 / 3);
+        on[2] = (uint8_t)(on[2] * 2 / 3);
+        glow[3] = 90u;
     }
     glow[0] = (uint8_t)(255.0 * r);
     glow[1] = (uint8_t)(255.0 * g);
     glow[2] = (uint8_t)(255.0 * b);
-    glow[3] = on[3] == 0u ? 0u : 110u;
     off[0] = glow[0];
     off[1] = glow[1];
     off[2] = glow[2];
@@ -428,7 +431,7 @@ NYREXVJ_PLUGIN_EXPORT int32_t nyrexvj_plugin_entry(const NvjHost* host, NvjPlugi
     plugin->api_minor = 2u;
     plugin->id = "nyrexvj-countdown";
     plugin->name = "Countdown";
-    plugin->version = "1.0.0";
+    plugin->version = "1.0.1";
     plugin->source_count = 1u;
     plugin->get_source = get_source;
     plugin->create = create;
