@@ -1,4 +1,26 @@
 {
   "schema": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "nyrexvj-beat-patterns",
+      "description": {
+        "en": "Five modulation sources that follow the beat: Beat Pulse, Offbeat, Step Gate, Build-up over 4 to 32 bars and Random Step. Put one on Plugin 1 to 8 and let it move any effect or layer value in time with the music.",
+        "de": "Fünf Modulationsquellen, die dem Beat folgen: Beat Pulse, Offbeat, Step Gate, Build-up über 4 bis 32 Takte und Random Step. Leg eine auf Plugin 1 bis 8 und lass sie jeden Effekt- oder Layer-Wert im Takt der Musik bewegen."
+      }
+    },
+    {
+      "id": "nyrexvj-countdown",
+      "description": {
+        "en": "A big glowing digital clock as an image source: count down to a time of day, run a timer or show the time. The background is transparent, so it sits on top of your visuals. When the countdown ends, the digits blink.",
+        "de": "Eine große leuchtende Digitaluhr als Bildquelle: zählt bis zu einer Uhrzeit herunter, läuft als Timer oder zeigt die Uhrzeit. Der Hintergrund ist durchsichtig, so liegt sie über deinen Visuals. Ist der Countdown vorbei, blinken die Ziffern."
+      }
+    },
+    {
+      "id": "nyrexvj-vhs",
+      "description": {
+        "en": "A worn video tape look: colour bleed, scanlines, a wobbling picture and a tracking band of noise that runs up the screen. Runs on the graphics card, with a processor fallback.",
+        "de": "Der Look eines abgenutzten Videobands: verlaufende Farben, Scanlines, ein wackelndes Bild und ein Rauschband, das über den Bildschirm läuft. Läuft auf der Grafikkarte, mit dem Prozessor als Rückfall."
+      }
+    }
+  ]
 }

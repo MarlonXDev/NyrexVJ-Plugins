@@ -1,0 +1,21 @@
+{
+  "format": "nyrexvj-plugin",
+  "version": 1,
+  "id": "nyrexvj-countdown",
+  "name": "Countdown",
+  "pluginVersion": "1.0.0",
+  "api": {
+    "major": 1,
+    "minor": 2
+  },
+  "category": "source.video",
+  "requires": [
+    "source.frame",
+    "frame.rgba8",
+    "parameters.typed"
+  ],
+  "library": {
+    "linux-x64": "nyrexvj_countdown.so",
+    "windows-x64": "nyrexvj_countdown.dll"
+  }
+}
