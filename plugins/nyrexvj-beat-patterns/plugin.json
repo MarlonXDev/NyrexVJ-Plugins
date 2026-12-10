@@ -3,7 +3,7 @@
   "version": 1,
   "id": "nyrexvj-beat-patterns",
   "name": "Beat Patterns",
-  "pluginVersion": "1.0.0",
+  "pluginVersion": "1.0.1",
   "api": {
     "major": 1,
     "minor": 2

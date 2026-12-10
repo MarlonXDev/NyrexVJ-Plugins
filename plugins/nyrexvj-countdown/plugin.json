@@ -3,7 +3,7 @@
   "version": 1,
   "id": "nyrexvj-countdown",
   "name": "Countdown",
-  "pluginVersion": "1.0.1",
+  "pluginVersion": "1.0.2",
   "api": {
     "major": 1,
     "minor": 2

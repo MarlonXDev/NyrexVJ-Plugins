@@ -26,7 +26,8 @@ function(nyrexvj_plugin id target)
         target_link_libraries(${target} PRIVATE m)
     endif()
     add_custom_command(TARGET ${target} POST_BUILD
-        COMMAND ${CMAKE_COMMAND} -E copy "${CMAKE_SOURCE_DIR}/plugins/${id}/plugin.json" "$<TARGET_FILE_DIR:${target}>/plugin.json")
+        COMMAND ${CMAKE_COMMAND} -E copy "${CMAKE_SOURCE_DIR}/plugins/${id}/plugin.json" "$<TARGET_FILE_DIR:${target}>/plugin.json"
+        COMMAND ${CMAKE_COMMAND} -E copy "${CMAKE_SOURCE_DIR}/plugins/${id}/preview.png" "$<TARGET_FILE_DIR:${target}>/preview.png")
 endfunction()
 
 nyrexvj_plugin(nyrexvj-beat-patterns nyrexvj_beat_patterns plugins/nyrexvj-beat-patterns/src/beat_patterns.c)

@@ -431,7 +431,7 @@ NYREXVJ_PLUGIN_EXPORT int32_t nyrexvj_plugin_entry(const NvjHost* host, NvjPlugi
     plugin->api_minor = 2u;
     plugin->id = "nyrexvj-countdown";
     plugin->name = "Countdown";
-    plugin->version = "1.0.1";
+    plugin->version = "1.0.2";
     plugin->source_count = 1u;
     plugin->get_source = get_source;
     plugin->create = create;

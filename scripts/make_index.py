@@ -32,7 +32,16 @@ def main():
                 "size": len(data),
                 "sha256": hashlib.sha256(data).hexdigest(),
             }
-        plugins.append({
+        preview = None
+        preview_name = f"{entry['id']}-{version}-preview.png"
+        if (dist / preview_name).is_file():
+            data = (dist / preview_name).read_bytes()
+            preview = {
+                "url": f"https://github.com/{REPOSITORY}/releases/download/{tag}/{preview_name}",
+                "size": len(data),
+                "sha256": hashlib.sha256(data).hexdigest(),
+            }
+        item = {
             "id": entry["id"],
             "name": manifest["name"],
             "version": version,
@@ -40,7 +49,10 @@ def main():
             "api": manifest["api"],
             "description": entry["description"],
             "downloads": downloads,
-        })
+        }
+        if preview is not None:
+            item["preview"] = preview
+        plugins.append(item)
     json.dump({"schema": 1, "release": tag, "plugins": plugins}, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")
 

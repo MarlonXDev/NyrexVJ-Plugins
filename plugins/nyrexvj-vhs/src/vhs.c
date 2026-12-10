@@ -211,7 +211,7 @@ NYREXVJ_PLUGIN_EXPORT int32_t nyrexvj_plugin_entry(const NvjHost* host, NvjPlugi
     plugin->api_minor = NYREXVJ_PLUGIN_API_MINOR;
     plugin->id = "nyrexvj-vhs";
     plugin->name = "VHS";
-    plugin->version = "1.0.0";
+    plugin->version = "1.0.1";
     plugin->source_count = 1u;
     plugin->get_source = get_source;
     plugin->create = create;
