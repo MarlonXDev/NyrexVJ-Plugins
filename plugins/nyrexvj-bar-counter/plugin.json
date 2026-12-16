@@ -1,0 +1,22 @@
+{
+  "format": "nyrexvj-plugin",
+  "version": 1,
+  "id": "nyrexvj-bar-counter",
+  "name": "Bar Counter",
+  "pluginVersion": "1.0.0",
+  "api": {
+    "major": 1,
+    "minor": 2
+  },
+  "category": "source.video",
+  "requires": [
+    "source.frame",
+    "frame.rgba8",
+    "host.beat",
+    "parameters.typed"
+  ],
+  "library": {
+    "linux-x64": "nyrexvj_bar_counter.so",
+    "windows-x64": "nyrexvj_bar_counter.dll"
+  }
+}

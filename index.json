@@ -21,6 +21,41 @@
         "en": "A worn video tape look: colour bleed, scanlines, a wobbling picture and a tracking band of noise that runs up the screen. Runs on the graphics card, with a processor fallback.",
         "de": "Der Look eines abgenutzten Videobands: verlaufende Farben, Scanlines, ein wackelndes Bild und ein Rauschband, das über den Bildschirm läuft. Läuft auf der Grafikkarte, mit dem Prozessor als Rückfall."
       }
+    },
+    {
+      "id": "nyrexvj-heat-map",
+      "description": {
+        "en": "Colours the picture by its brightness, like a thermal camera. Five palettes: Thermal, Night vision, Sunset, Ice and Gold, with contrast, a slow colour drift and a mix with the original picture. Runs on the graphics card, with a processor fallback.",
+        "de": "Färbt das Bild nach seiner Helligkeit ein, wie eine Wärmebildkamera. Fünf Paletten: Thermal, Nachtsicht, Sunset, Ice und Gold, mit Kontrast, langsam wanderndem Farbverlauf und Mischung mit dem Originalbild. Läuft auf der Grafikkarte, mit dem Prozessor als Rückfall."
+      }
+    },
+    {
+      "id": "nyrexvj-light-leaks",
+      "description": {
+        "en": "Soft light that drifts in from the edges, like light leaking into an old film camera. Warm or cool, slow or fast, and it can flare up on every beat. Runs on the graphics card, with a processor fallback.",
+        "de": "Weiches Licht, das von den Rändern ins Bild zieht, wie Lichteinfall in einer alten Filmkamera. Warm oder kühl, langsam oder schnell, und es kann auf jedem Beat aufleuchten. Läuft auf der Grafikkarte, mit dem Prozessor als Rückfall."
+      }
+    },
+    {
+      "id": "nyrexvj-light-sweep",
+      "description": {
+        "en": "A band of light that sweeps over the picture in time with the beat: left to right, top to bottom, diagonal or from the middle outwards, once every 1, 2, 4 or 8 beats. Runs on the graphics card, with a processor fallback.",
+        "de": "Ein Lichtband, das im Takt über das Bild zieht: von links nach rechts, von oben nach unten, diagonal oder aus der Mitte nach außen, einmal alle 1, 2, 4 oder 8 Beats. Läuft auf der Grafikkarte, mit dem Prozessor als Rückfall."
+      }
+    },
+    {
+      "id": "nyrexvj-euclid",
+      "description": {
+        "en": "Three modulation sources for rhythms beyond four to the floor: Euclid Rhythm spreads hits evenly over up to 16 steps, Chance Gate fires each step only by chance, and Ratchet rolls fast hits at the end of a bar.",
+        "de": "Drei Modulationsquellen für Rhythmen jenseits von Four to the Floor: Euclid Rhythm verteilt Schläge gleichmäßig auf bis zu 16 Schritte, Chance Gate feuert jeden Schritt nur mit einer Wahrscheinlichkeit, und Ratchet spielt am Ende eines Takts einen schnellen Wirbel."
+      }
+    },
+    {
+      "id": "nyrexvj-bar-counter",
+      "description": {
+        "en": "An image source that shows bar and beat in big digits, a box for every beat, a line that fills up over 8, 16 or 32 bars and the tempo. Put it on the preview or a second screen to see when the next drop is due.",
+        "de": "Eine Bildquelle, die Takt und Beat in großen Ziffern zeigt, ein Kästchen für jeden Beat, eine Linie, die sich über 8, 16 oder 32 Takte füllt, und das Tempo. Leg sie auf die Vorschau oder einen zweiten Bildschirm, dann siehst du, wann der nächste Drop kommt."
+      }
     }
   ]
 }

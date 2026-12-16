@@ -11,6 +11,11 @@ Deutsch: [README.de.md](README.de.md)
 | [Beat Patterns](plugins/nyrexvj-beat-patterns/README.md) | Modulation | Beat Pulse, Offbeat, Step Gate, Build-up and Random Step, all in time with the beat |
 | [Countdown](plugins/nyrexvj-countdown/README.md) | Image source | A glowing digital clock: count down to a time, run a timer or show the time |
 | [VHS](plugins/nyrexvj-vhs/README.md) | Video effect | A worn video tape look with colour bleed, scanlines and a tracking band |
+| [Heat Map](plugins/nyrexvj-heat-map/README.md) | Video effect | Colours the picture by its brightness, like a thermal camera |
+| [Light Leaks](plugins/nyrexvj-light-leaks/README.md) | Video effect | Soft light that drifts in from the edges and flares up on the beat |
+| [Light Sweep](plugins/nyrexvj-light-sweep/README.md) | Video effect | A band of light that sweeps over the picture in time with the beat |
+| [Euclid Rhythms](plugins/nyrexvj-euclid/README.md) | Modulation | Euclid Rhythm, Chance Gate and Ratchet |
+| [Bar Counter](plugins/nyrexvj-bar-counter/README.md) | Image source | Bar, beat, phrase and tempo in big digits |
 
 ## Layout
 
